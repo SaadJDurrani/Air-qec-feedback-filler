@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QE Feedback Assistant</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><div class="logo">QE</div><div><h1>Feedback Assistant</h1><p id="site">Current university portal</p></div></header>
+<main>
+<nav aria-label="Evaluation type">
+<button data-type="course" class="tab active">Course</button>
+<button data-type="teacher" class="tab">Teacher</button>
+<button data-type="online" class="tab">Online</button>
+</nav>
+<div class="status"><span id="status">Ready</span><small id="details"></small></div>
+<label for="rating">Default rating</label>
+<div class="ratings" id="ratings">
+<label><input type="radio" name="rating" value="A" checked><span>A</span></label>
+<label><input type="radio" name="rating" value="B"><span>B</span></label>
+<label><input type="radio" name="rating" value="C"><span>C</span></label>
+<label><input type="radio" name="rating" value="D"><span>D</span></label>
+</div>
+<div id="comments"></div>
+<label for="mode">Submission mode</label>
+<select id="mode"><option value="fill">Fill only — review and save myself</option><option value="one">Fill and submit one evaluation</option><option value="continuous">Submit and continue to next evaluation</option></select>
+<label class="check"><input id="autoSelect" type="checkbox" checked> Select next available teacher/course if needed</label>
+<label class="check confirm"><input id="confirmed" type="checkbox"> I confirm these ratings and comments reflect my feedback.</label>
+<div class="actions"><button id="start" class="primary">Start</button><button id="stop" class="secondary">Stop</button></div>
+<p class="note">Runs only on the permitted portal in this tab. Continues after reload when enabled; stops if submission cannot be confirmed.</p>
+</main><script src="popup.js"></script>
+</body></html>
